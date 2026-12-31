@@ -86,14 +86,15 @@ Dataset source: [PaySim Synthetic Financial Dataset – Kaggle](https://www.kagg
 **Implementation and experimentation in progress.**
 
 Completed work includes:
-- Dataset preprocessing and splitting
-- Initial transaction graph construction
-- Historical graph feature engineering
-- Model B training and evaluation
-- Baseline model training and evaluation
-- Comparative analysis and visualization
+- Dataset preprocessing and chronological splitting.
+- Initial transaction graph construction.
+- Historical graph feature engineering.
+- Baseline Random Forest model development and evaluation (Model A).
+- Graph-enhanced Random Forest model development and evaluation (Model B).
+- Feature importance analysis for Model A.
+- Initial comparative analysis of both approaches.
 
-Further development, model integration, and research documentation are ongoing.
+Further experimentation, model integration, application development, and research documentation are ongoing.
 
 ## Academic Details
 SY B.Sc. Artificial Intelligence and Machine Learning  
